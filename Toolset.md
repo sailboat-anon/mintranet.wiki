@@ -18,6 +18,3 @@
 # **COMMS**
 * ircd.js: https://github.com/alexyoung/ircd.js
 
-# **ENCRYPTION SERVICE**
-* https://www.aescrypt.com/linux_aes_crypt.html
-
