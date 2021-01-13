@@ -1,5 +1,5 @@
 # High Availability
-Deployments through kubernetes ensure high-availability, low-latency services to keep our **mintranet** functional under any load.
+Deployments through kubernetes ensure [high-availability](https://microk8s.io/docs), low-latency services to keep our **mintranet** functional under any load.
 
 # Stability
 BSD has long proven the stalwart of stability, and [FreeBSD](https://www.freebsd.org/) has always been accessible to the novice/intermediate unix enthusiast.
@@ -20,3 +20,7 @@ BSD has long proven the stalwart of stability, and [FreeBSD](https://www.freebsd
 
 ## Public Key Infrastructure
 * OpenXPKI: [Features](http://www.openxpki.org/features.html) | [GitHub](https://github.com/openxpki/openxpki/)
+
+## Architecture
+* [Serverless design](https://en.wikipedia.org/wiki/Serverless_computing) / [Microservices](https://en.wikipedia.org/wiki/Microservices)
+* Each microservice is [containerized](https://www.docker.com/) to ensure security, dependency compliance, low-bloat, and high-availability
