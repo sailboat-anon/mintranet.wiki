@@ -1,3 +1,3 @@
-**__MINTRANET - Trustworthy, Private, Secure, Sovereign__**
+# **__MINTRANET - Trustworthy, Private, Secure, Sovereign__**
 
 Secure, private, personal LAN for communicating with other introverts safely.
