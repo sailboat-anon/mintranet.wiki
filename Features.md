@@ -14,3 +14,9 @@ BSD has long proven the stalwart of stability, and [FreeBSD](https://www.freebsd
 
 ## Transport
 * TLS 1.3 ([RFC 8446](https://tools.ietf.org/html/rfc8446)) where-ever possible; 1.2 [RFC 5246](https://tools.ietf.org/html/rfc5246) otherwise; never [1.1](https://security.stackexchange.com/questions/57878/what-are-the-main-vulnerabilities-of-tls-v1-1);
+
+## Encryption (kinetic)
+* AES
+
+## Public Key Infrastructure
+* OpenXPKI: [Features](http://www.openxpki.org/features.html) | [GitHub](https://github.com/openxpki/openxpki/)
