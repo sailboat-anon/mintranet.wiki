@@ -16,8 +16,8 @@
 Raspberry Pi 4 - Debian stable
 
 ### Services
-* UI - (Node)[https://hub.docker.com/_/node]
-* database - (redis)[https://hub.docker.com/_/redis]
-* https - (nginx)[https://hub.docker.com/_/nginx]
-* encryption (temp) - (veracrypt)[https://hub.docker.com/r/dcflachs/veracrypt-gui]
+* UI - [Node](https://hub.docker.com/_/node)
+* database - [redis](https://hub.docker.com/_/redis)
+* https - [nginx](https://hub.docker.com/_/nginx)
+* encryption (temp) - [veracrypt](https://hub.docker.com/r/dcflachs/veracrypt-gui)
 
