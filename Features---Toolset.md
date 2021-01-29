@@ -16,11 +16,8 @@ BSD has long proven the stalwart of stability, and [OpenBSD](https://www.openbsd
 ## VPN
 * [WireGuard](https://www.wireguard.com/) manages VPN traffic and serves as the edge server
 
-## Transport
-* TLS 1.3 ([RFC 8446](https://tools.ietf.org/html/rfc8446)) where-ever possible; 1.2 [RFC 5246](https://tools.ietf.org/html/rfc5246) otherwise; never [1.1](https://security.stackexchange.com/questions/57878/what-are-the-main-vulnerabilities-of-tls-v1-1);
-
 ## Encryption
-* [OpenSSL](https://www.openssl.org/) with [AES-256](https://tools.ietf.org/html/rfc3565) cypher
+* [LibreSSL](https://www.libressl.org/) with [AES-256](https://tools.ietf.org/html/rfc3565) cypher
 * At rest: [VeraCrypt](https://sourceforge.net/projects/veracrypt/)
 
 ## Public Key Infrastructure
