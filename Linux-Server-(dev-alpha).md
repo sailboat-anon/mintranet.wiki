@@ -10,6 +10,15 @@
 * docker pull itsthenetwork/alpine-libressl
 * sudo docker run -it --name=libressl --rm -v $PWD:/tmp itsthenetwork/alpine-libressl md5 /tmp/test.txt
 
+### Logging / Metrics / Notification
+* ELK stack - [elk](https://logz.io/blog/elk-stack-on-docker/)
+
+### API Gateway
+* nginx - [nginx](https://hub.docker.com/_/nginx)
+
+### Storage
+* NFS - [alpine nfs](https://hub.docker.com/r/itsthenetwork/nfs-server-alpine/)
+
 ## Edge Server (in your pocket)
 
 ### Specs - Can be anything, will just run API UI
