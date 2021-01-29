@@ -18,6 +18,7 @@
 
 ### Storage
 * NFS - [alpine nfs](https://hub.docker.com/r/itsthenetwork/nfs-server-alpine/)
+* encryption (rest) - [luks2](https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup)
 
 ## Edge Server (in your pocket)
 
