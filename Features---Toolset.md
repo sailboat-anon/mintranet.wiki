@@ -13,6 +13,9 @@ BSD has long proven the stalwart of stability, and [OpenBSD](https://www.openbsd
     * Strong cryptography and randomization
     * System call and filesystem access restrictions to limit process capabilities
 
+## Certificate Authority
+* https://www.pbdigital.org/openbsd/libressl/2019/10/14/offline-root-certificate-authority-openbsd.html
+
 ## VPN
 * [WireGuard](https://www.wireguard.com/) manages VPN traffic and serves as the edge server
 
