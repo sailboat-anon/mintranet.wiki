@@ -11,7 +11,7 @@
 * sudo docker run -it --name=libressl --rm -v $PWD:/tmp itsthenetwork/alpine-libressl md5 /tmp/test.txt
 
 ### Logging / Metrics / Notification
-* ELK stack - [elk](https://github.com/deviantony/docker-elk)
+* ELK stack - [elk](https://github.com/deviantony/docker-elk/tree/tls)
 
 ### API Gateway
 * nginx - [nginx](https://hub.docker.com/r/arm32v7/nginx/)
