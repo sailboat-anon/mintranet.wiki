@@ -14,7 +14,7 @@
 * ELK stack - [elk](https://logz.io/blog/elk-stack-on-docker/)
 
 ### API Gateway
-* nginx - [nginx](https://hub.docker.com/_/nginx)
+* nginx - [nginx](https://hub.docker.com/r/arm32v7/nginx/)
 
 ### Storage
 * NFS - [alpine nfs](https://hub.docker.com/r/itsthenetwork/nfs-server-alpine/)
@@ -28,6 +28,6 @@ Raspberry Pi 4 - Debian stable
 ### Services
 * UI - [Node](https://hub.docker.com/_/node)
 * database - [redis](https://hub.docker.com/_/redis)
-* https - [nginx](https://hub.docker.com/_/nginx)
+* https - [nginx](https://hub.docker.com/r/arm32v7/nginx/)
 * encryption (temp) - [veracrypt](https://hub.docker.com/r/dcflachs/veracrypt-gui)
 
