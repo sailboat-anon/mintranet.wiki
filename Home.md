@@ -2,7 +2,4 @@
 
 Secure, private, personal LAN for communicating with other introverts safely.
 
-[Toolset!](https://github.com/sailboat-anon/mintranet/wiki/Features---Toolset)
-
-[Architecture!](https://github.com/sailboat-anon/mintranet/wiki/Architecture)
-
+[Toolset & Features](https://github.com/sailboat-anon/mintranet/wiki/Features---Toolset) | [Architecture](https://github.com/sailboat-anon/mintranet/wiki/Architecture)
