@@ -5,6 +5,10 @@
 ### DNS
 * docker pull store/internetsystemsconsortium/bind9:9.11
 * [Install](https://hub.docker.com/_/bind9/plans/3af94cc6-b9c6-43c2-8658-e617ef977949?tab=instructions)
+* Run:
+```
+sudo docker build /home/pi/mintranet/dns
+```
 
 ### CA
 * docker pull itsthenetwork/alpine-libressl
